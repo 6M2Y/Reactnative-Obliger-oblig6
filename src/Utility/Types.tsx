@@ -23,3 +23,8 @@ export interface Location {
   text: string;
   action: () => void;
 }
+
+export type RootStackParamList = {
+  LocationScreen: undefined;
+  LocationDetail: { location: any };
+};

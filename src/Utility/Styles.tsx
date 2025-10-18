@@ -29,7 +29,6 @@ const Styles = StyleSheet.create({
   },
   /* content styles */
   content: {
-    marginVertical: 30,
     justifyContent: 'center',
     alignItems: 'center',
     backgroundColor: '#f0f0f0',
@@ -97,7 +96,7 @@ const Styles = StyleSheet.create({
     height: 120,
     backgroundColor: '#f8f8f8',
     marginHorizontal: 10,
-    marginBottom: 20,
+    marginVertical: 20,
   },
   footerHeaderText: {
     fontWeight: 'bold',

@@ -4,6 +4,7 @@ import BookTableScreen from './src/screens/BookTableScreen';
 import LocationScreen from './src/screens/LocationScreen';
 import { MenuProvider } from 'react-native-popup-menu';
 import MainTabs from './src/components/MainTabs'; //renders bottom tabs
+import LocationDetail from './src/screens/LocationDetail';
 
 const stack = createNativeStackNavigator();
 
@@ -23,6 +24,19 @@ export default function App() {
             options={{
               headerShown: true,
               title: 'Book a table',
+            }}
+          />
+          <stack.Screen
+            name="LocationScreen"
+            component={LocationScreen}
+            options={{ title: 'Locations' }}
+          />
+          <stack.Screen
+            name="LocationDetail"
+            component={LocationDetail}
+            options={{
+              title: 'Details',
+              headerShown: true,
             }}
           />
           <stack.Screen

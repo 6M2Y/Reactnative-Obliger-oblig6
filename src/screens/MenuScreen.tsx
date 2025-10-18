@@ -30,6 +30,7 @@ const styles = StyleSheet.create({
     flex: 1,
     padding: 16,
     backgroundColor: '#fff',
+    marginTop: 50,
   },
   header: {
     fontSize: 22,
